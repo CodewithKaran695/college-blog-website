@@ -1,0 +1,402 @@
+{% extends "base.html" %}
+
+{% block title %}
+  About Us
+{% endblock title %}
+
+{% block content %}
+  <!-- Hero Section -->
+  <div class="bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 text-white py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="mb-6">
+        <span class="text-6xl">🏫</span>
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">About Our Platform</h1>
+      <p class="text-xl md:text-2xl text-indigo-100 max-w-3xl mx-auto">
+        Connecting students through meaningful conversations and shared experiences
+      </p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="bg-gray-50 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Who We Are Section -->
+      <section class="mb-20">
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+          <div class="md:flex">
+            <div class="md:w-1/3 bg-gradient-to-br from-indigo-500 to-purple-600 p-8 flex items-center justify-center">
+              <div class="text-center">
+                <span class="text-8xl">📌</span>
+                <h2 class="text-3xl font-bold text-white mt-4">Who We Are</h2>
+              </div>
+            </div>
+            <div class="md:w-2/3 p-8 md:p-12">
+              <p class="text-gray-700 text-lg leading-relaxed mb-4">
+                Welcome to <span class="font-bold text-indigo-600">CampusConnect</span> — a student-driven blogging and discussion platform built exclusively for college students.
+              </p>
+              <p class="text-gray-700 text-lg leading-relaxed">
+                This platform is designed to give students a safe, authenticated space to share ideas, experiences, questions, and knowledge with their peers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Purpose Section -->
+      <section class="mb-20">
+        <div class="text-center mb-12">
+          <span class="text-6xl mb-4 inline-block">🎯</span>
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Purpose</h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            College life is more than just lectures and exams
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Purpose Card 1 -->
+          <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 text-center mb-2">Sharing Knowledge</h3>
+            <p class="text-gray-600 text-center">Exchange ideas and learn from each other's experiences</p>
+          </div>
+
+          <!-- Purpose Card 2 -->
+          <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-green-400 to-green-600 rounded-lg flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 text-center mb-2">Asking Questions</h3>
+            <p class="text-gray-600 text-center">No question is too small - ask without hesitation</p>
+          </div>
+
+          <!-- Purpose Card 3 -->
+          <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-lg flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 text-center mb-2">Expressing Creativity</h3>
+            <p class="text-gray-600 text-center">Share your unique perspectives and creative ideas</p>
+          </div>
+
+          <!-- Purpose Card 4 -->
+          <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition duration-300 transform hover:-translate-y-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-pink-400 to-pink-600 rounded-lg flex items-center justify-center mb-4 mx-auto">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-gray-900 text-center mb-2">Learning Together</h3>
+            <p class="text-gray-600 text-center">Grow alongside fellow students in your journey</p>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <div class="bg-gradient-to-r from-indigo-50 to-purple-50 rounded-2xl p-8 max-w-4xl mx-auto border border-indigo-100">
+            <p class="text-xl text-gray-700 leading-relaxed">
+              Our goal is to <span class="font-bold text-indigo-600">connect students</span> through meaningful content and encourage healthy academic and social discussions within the campus community.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- What You Can Do Section -->
+      <section class="mb-20">
+        <div class="text-center mb-12">
+          <span class="text-6xl mb-4 inline-block">✍️</span>
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">What You Can Do Here</h2>
+          <p class="text-xl text-gray-600">Once logged in, students can:</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <!-- Feature 1 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-indigo-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">📝</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Create Blog Posts</h3>
+                <p class="text-gray-600">Share your thoughts with or without images</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-blue-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">✏️</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Edit or Delete Posts</h3>
+                <p class="text-gray-600">Full control over your own content</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-red-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">❤️</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Like Posts</h3>
+                <p class="text-gray-600">Show appreciation for others' content</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-green-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">💬</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Comment & Engage</h3>
+                <p class="text-gray-600">Join discussions and share your views</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-purple-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">👤</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Manage Your Posts</h3>
+                <p class="text-gray-600">View all your posts in one place</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="bg-white rounded-xl shadow-lg p-8 border-t-4 border-yellow-500 hover:shadow-2xl transition duration-300">
+            <div class="flex items-start space-x-4">
+              <div class="flex-shrink-0">
+                <span class="text-4xl">🔐</span>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-gray-900 mb-2">Secure Environment</h3>
+                <p class="text-gray-600">Safe, authenticated platform</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 text-center">
+          <div class="bg-indigo-50 rounded-xl p-6 max-w-3xl mx-auto border-l-4 border-indigo-600">
+            <p class="text-lg text-gray-700 italic">
+              Every feature is designed to ensure <span class="font-bold text-indigo-600">ownership, security, and fairness</span>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Authentication Matters Section -->
+      <section class="mb-20">
+        <div class="bg-gradient-to-br from-indigo-600 to-purple-700 rounded-3xl shadow-2xl overflow-hidden">
+          <div class="p-12 text-white">
+            <div class="text-center mb-8">
+              <span class="text-6xl mb-4 inline-block">🔐</span>
+              <h2 class="text-4xl font-bold mb-4">Why Authentication Matters</h2>
+              <p class="text-xl text-indigo-100">We believe accountability creates better communities</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+              <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 backdrop-blur-lg rounded-full flex items-center justify-center mx-auto mb-4">
+                  <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                  </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Logged-in Users Only</h3>
+                <p class="text-indigo-100">Only authenticated users can post, comment, or like</p>
+              </div>
+
+              <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 backdrop-blur-lg rounded-full flex items-center justify-center mx-auto mb-4">
+                  <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                  </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Content Ownership</h3>
+                <p class="text-indigo-100">Users can manage only their own content</p>
+              </div>
+
+              <div class="text-center">
+                <div class="w-20 h-20 bg-white/20 backdrop-blur-lg rounded-full flex items-center justify-center mx-auto mb-4">
+                  <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/>
+                  </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Respectful Interactions</h3>
+                <p class="text-indigo-100">All interactions remain respectful and traceable</p>
+              </div>
+            </div>
+
+            <div class="mt-12 text-center">
+              <div class="inline-block bg-white/10 backdrop-blur-lg rounded-xl px-8 py-4 border border-white/20">
+                <p class="text-lg font-semibold">
+                  This keeps the platform <span class="text-yellow-300">safe, genuine, and student-focused</span>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technology Section -->
+      <section class="mb-20">
+        <div class="text-center mb-12">
+          <span class="text-6xl mb-4 inline-block">🛠️</span>
+          <h2 class="text-4xl font-bold text-gray-900 mb-4">Technology Behind the Platform</h2>
+          <p class="text-xl text-gray-600">Built with modern, powerful technologies</p>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="space-y-4">
+              <div class="flex items-center space-x-4 p-4 bg-green-50 rounded-lg border-l-4 border-green-500">
+                <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                <div>
+                  <h4 class="font-bold text-gray-900">Django</h4>
+                  <p class="text-gray-600 text-sm">Backend Framework</p>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                <div>
+                  <h4 class="font-bold text-gray-900">HTML, CSS & Tailwind CSS</h4>
+                  <p class="text-gray-600 text-sm">Frontend Design</p>
+                </div>
+              </div>
+
+              <div class="flex items-center space-x-4 p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                <div>
+                  <h4 class="font-bold text-gray-900">SQLite / PostgreSQL</h4>
+                  <p class="text-gray-600 text-sm">Database Management</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-center space-x-4 p-4 bg-indigo-50 rounded-lg border-l-4 border-indigo-500">
+                <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+                <div>
+                  <h4 class="font-bold text-gray-900">Django Authentication</h4>
+                  <p class="text-gray-600 text-sm">Security System</p>
+                </div>
+              </div>
+
+              <div class="bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg p-6 border border-gray-200">
+                <p class="text-gray-700 leading-relaxed">
+                  The project follows <span class="font-bold text-indigo-600">real-world development practices</span> and focuses on performance, security, and scalability.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Vision Section -->
+      <section class="mb-20">
+        <div class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-3xl shadow-xl overflow-hidden border border-green-100">
+          <div class="p-12">
+            <div class="text-center mb-8">
+              <span class="text-6xl mb-4 inline-block">🌱</span>
+              <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Vision</h2>
+              <p class="text-xl text-gray-600">We aim to grow this platform into a digital campus community</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+              <div class="bg-white rounded-xl p-6 shadow-md text-center hover:shadow-lg transition duration-300">
+                <div class="text-4xl mb-3">📚</div>
+                <h4 class="font-bold text-gray-900 mb-2">Learn from Each Other</h4>
+                <p class="text-gray-600 text-sm">Share knowledge and experiences</p>
+              </div>
+
+              <div class="bg-white rounded-xl p-6 shadow-md text-center hover:shadow-lg transition duration-300">
+                <div class="text-4xl mb-3">🎁</div>
+                <h4 class="font-bold text-gray-900 mb-2">Share Opportunities</h4>
+                <p class="text-gray-600 text-sm">Resources and opportunities for all</p>
+              </div>
+
+              <div class="bg-white rounded-xl p-6 shadow-md text-center hover:shadow-lg transition duration-300">
+                <div class="text-4xl mb-3">💪</div>
+                <h4 class="font-bold text-gray-900 mb-2">Build Confidence</h4>
+                <p class="text-gray-600 text-sm">Grow through writing and sharing</p>
+              </div>
+
+              <div class="bg-white rounded-xl p-6 shadow-md text-center hover:shadow-lg transition duration-300">
+                <div class="text-4xl mb-3">🤝</div>
+                <h4 class="font-bold text-gray-900 mb-2">Connect Beyond</h4>
+                <p class="text-gray-600 text-sm">Build relationships outside classrooms</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action Section -->
+      <section class="mb-12">
+        <div class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-3xl shadow-2xl overflow-hidden">
+          <div class="p-12 text-center text-white">
+            <span class="text-6xl mb-6 inline-block">🤝</span>
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Join the Community</h2>
+            <p class="text-xl md:text-2xl text-indigo-100 mb-4 max-w-3xl mx-auto">
+              If you're a student with ideas, questions, or experiences to share — this platform is built for you.
+            </p>
+            <p class="text-lg text-indigo-100 mb-8">
+              Create an account, start writing, and be a part of the conversation.
+            </p>
+            
+            {% if not user.is_authenticated %}
+            <div class="flex justify-center gap-4 flex-wrap">
+              <a href="{% url 'accounts:signup' %}" class="px-8 py-4 bg-white text-indigo-600 rounded-lg font-bold text-lg hover:bg-gray-100 transition duration-200 shadow-lg transform hover:scale-105">
+                Get Started Now
+              </a>
+              <a href="{% url 'accounts:login' %}" class="px-8 py-4 bg-indigo-700 text-white rounded-lg font-bold text-lg hover:bg-indigo-800 transition duration-200 border-2 border-white transform hover:scale-105">
+                Sign In
+              </a>
+            </div>
+            {% else %}
+            <div class="flex justify-center gap-4 flex-wrap">
+              <a href="{% url 'feed:create_post' %}" class="px-8 py-4 bg-white text-indigo-600 rounded-lg font-bold text-lg hover:bg-gray-100 transition duration-200 shadow-lg transform hover:scale-105">
+                Create Your First Post
+              </a>
+              <a href="{% url 'feed:feed_page' %}" class="px-8 py-4 bg-indigo-700 text-white rounded-lg font-bold text-lg hover:bg-indigo-800 transition duration-200 border-2 border-white transform hover:scale-105">
+                Explore Feed
+              </a>
+            </div>
+            {% endif %}
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+{% endblock content %}
